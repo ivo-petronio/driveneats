@@ -1,4 +1,5 @@
-## - Important: Although this web app is responsive, it was originally designed for mobile. For the best experience, please access it from a mobile device.
+```dif
+- Important: ``` ## Although this web app is responsive, it was originally designed for mobile. For the best experience, please access it from a mobile device.
 
 <br>
 
