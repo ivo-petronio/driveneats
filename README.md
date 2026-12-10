@@ -1,8 +1,8 @@
-## $${\color{red}IMPORTANT}$$: Although this application is responsive, the initial idea was to develop a mobile app. Therefore, for a better experience, please access the application's website using a mobile device
+## $${\color{red}IMPORTANT}$$: Although this web app is responsive, it was originally designed for mobile. For the best experience, please access it from a mobile device.
 
 <br>
 
-[LINK 4 APP](https://ivo-petronio.github.io/driveneats)
+[ACCESS MY APP HERE](https://ivo-petronio.github.io/driveneats)
 
 <br />
 
